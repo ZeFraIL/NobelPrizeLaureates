@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/search_title"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+    <item
+        android:id="@+id/action_filter_country"
+        android:title="@string/filter_by_country"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_filter_year"
+        android:title="@string/filter_by_year"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_filter_category"
+        android:title="@string/filter_by_category"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_scientific_diaspora"
+        android:title="@string/scientific_diaspora"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_quiz"
+        android:title="Nobel AI Quiz"
+        app:showAsAction="never" />
+</menu>

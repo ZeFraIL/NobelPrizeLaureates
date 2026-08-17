@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">NobelPrizeLaureates</string>
+    <string name="search_hint">Search laureates…</string>
+    <string name="search_title">Search</string>
+    <string name="filter_by_country">Filter by Country</string>
+    <string name="filter_by_year">Filter by Year</string>
+    <string name="filter_by_category">Filter by Category</string>
+    <string name="select_country">Select Country</string>
+    <string name="select_year">Select Year</string>
+    <string name="select_category">Select Category</string>
+    <string name="choose_action">Choose Action</string>
+    <string name="open_web">Open Wikipedia</string>
+    <string name="search_youtube">Search on YouTube</string>
+    <string name="no_link">Wikipedia link not available</string>
+    <string name="close">Close</string>
+    <string name="scientific_diaspora">Scientific Diaspora</string>
+    <string name="diaspora_description">Laureates who were born in one country but received their prize while working in another.</string>
+</resources>

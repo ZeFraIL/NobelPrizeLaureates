@@ -1,0 +1,8 @@
+- `[x]` Добавить методы `getUniqueCategories()` и `getLaureatesByCategory()` в `DBHelper.java`
+- `[x]` Создать разметку `fragment_search_by_category.xml`
+- `[x]` Зарегистрировать новый фрагмент в `nav_graph.xml`
+- `[x]` Добавить пункт меню для перехода в `main_menu.xml`
+- `[x]` Добавить строковые ресурсы в `strings.xml`
+- `[x]` Реализовать класс `SearchByCategoryFragment.java`
+- `[x]` Добавить логику навигации в `LaureatesListFragment.java`
+- `[ ]` Собрать и проверить проект

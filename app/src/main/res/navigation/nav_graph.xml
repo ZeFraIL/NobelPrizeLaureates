@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/laureatesListFragment">
+
+    <fragment
+        android:id="@+id/laureatesListFragment"
+        android:name="zeev.fraiman.nobelprizelaureates.ui.LaureatesListFragment"
+        android:label="Laureates"
+        tools:layout="@layout/fragment_laureates_list" >
+        <action
+            android:id="@+id/action_laureatesListFragment_to_searchByCountryFragment"
+            app:destination="@id/searchByCountryFragment" />
+        <action
+            android:id="@+id/action_laureatesListFragment_to_searchByYearFragment"
+            app:destination="@id/searchByYearFragment" />
+        <action
+            android:id="@+id/action_laureatesListFragment_to_searchByCategoryFragment"
+            app:destination="@id/searchByCategoryFragment" />
+        <action
+            android:id="@+id/action_laureatesListFragment_to_scientificDiasporaFragment"
+            app:destination="@id/scientificDiasporaFragment" />
+        <action
+            android:id="@+id/action_laureatesListFragment_to_quizFragment"
+            app:destination="@id/quizFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchByCountryFragment"
+        android:name="zeev.fraiman.nobelprizelaureates.ui.SearchByCountryFragment"
+        android:label="Search by Country"
+        tools:layout="@layout/fragment_search_by_country" />
+
+    <fragment
+        android:id="@+id/searchByYearFragment"
+        android:name="zeev.fraiman.nobelprizelaureates.ui.SearchByYearFragment"
+        android:label="Search by Year"
+        tools:layout="@layout/fragment_search_by_year" />
+
+    <fragment
+        android:id="@+id/searchByCategoryFragment"
+        android:name="zeev.fraiman.nobelprizelaureates.ui.SearchByCategoryFragment"
+        android:label="Search by Category"
+        tools:layout="@layout/fragment_search_by_category" />
+
+    <fragment
+        android:id="@+id/scientificDiasporaFragment"
+        android:name="zeev.fraiman.nobelprizelaureates.ui.ScientificDiasporaFragment"
+        android:label="Scientific Diaspora"
+        tools:layout="@layout/fragment_scientific_diaspora" />
+
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="zeev.fraiman.nobelprizelaureates.ui.QuizFragment"
+        android:label="Nobel Quiz"
+        tools:layout="@layout/fragment_quiz" />
+</navigation>
